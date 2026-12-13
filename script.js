@@ -5,7 +5,7 @@
 const CONFIG = {
   school:     "贵州商学院",        // 学校全名
   campus:     "白云校区",          // 校区
-  address:    "贵阳市白云区麦架镇二十六大道1号",
+  address:    "贵阳市白云区麦架镇二十六大道",
   year:       "2027",
   reportDate: "2027-09-04",       // 报到日（占位，待确认）
   militaryDate: "2027-09-07",     // 军训开始（占位，待确认）
